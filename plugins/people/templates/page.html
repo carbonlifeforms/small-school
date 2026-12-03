@@ -1,0 +1,6 @@
+<article class="piece person">
+  {{ with .Item.image }}<figure class="portrait">{{ field "image" $.Item }}</figure>{{ end }}
+  <h1>{{ .Item.title }}</h1>
+  {{ with .Item.role }}<p class="role">{{ . }}</p>{{ end }}
+  {{ with .Item.summary }}<div class="prose"><p>{{ . }}</p></div>{{ end }}
+</article>

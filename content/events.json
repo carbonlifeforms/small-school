@@ -1,0 +1,39 @@
+{
+  "collections": {
+    "events": [
+      {
+        "id": "ends",
+        "values": {
+          "title": "Term ends",
+          "slug": "term-ends",
+          "starts": "2026-12-18T12:00:00Z",
+          "place": "The gate",
+          "summary": "The last morning. Home at twelve, the same as every day.",
+          "status": "published"
+        }
+      },
+      {
+        "id": "starts",
+        "values": {
+          "title": "Term starts",
+          "slug": "term-starts",
+          "starts": "2027-01-06T08:00:00Z",
+          "place": "The gate",
+          "summary": "The gate opens at eight.",
+          "status": "published"
+        }
+      },
+      {
+        "id": "half",
+        "values": {
+          "title": "Half term",
+          "slug": "half-term",
+          "starts": "2027-02-15T08:00:00Z",
+          "place": "Closed",
+          "summary": "A week. The gate stays shut.",
+          "status": "published"
+        }
+      }
+    ]
+  }
+}

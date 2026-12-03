@@ -1,0 +1,53 @@
+# A name, a role, a portrait, a short bio.
+id = "people"
+name = "People"
+version = 1
+runtime = "none"
+
+[[collection]]
+id = "people"
+name = "People"
+path = "/people/{slug}"
+list_path = "/people/"
+list_template = "list.html"
+page_template = "page.html"
+title = "title"
+slug = "slug"
+status = "status"
+sort = "position"
+
+[[collection.field]]
+id = "title"
+type = "text"
+required = true
+help = "The person's name."
+
+[[collection.field]]
+id = "slug"
+type = "slug"
+from = "title"
+
+[[collection.field]]
+id = "role"
+type = "text"
+help = "What they do here."
+
+[[collection.field]]
+id = "position"
+type = "text"
+help = "The order on the page. 01 comes first."
+
+[[collection.field]]
+id = "image"
+type = "image"
+help = "A portrait. A drawing is enough."
+
+[[collection.field]]
+id = "summary"
+type = "text"
+widget = "textarea"
+help = "A few lines, not a biography."
+
+[[collection.field]]
+id = "status"
+type = "status"

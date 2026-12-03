@@ -1,0 +1,41 @@
+{{ $home := .Site.Plugins.front.home }}
+{{ $people := .Site.Plugins.people.people }}
+{{ $events := .Site.Plugins.events.events }}
+<section class="day">
+  <header>
+    <h1>{{ $home.name }}</h1>
+    <p>{{ $home.line }}</p>
+  </header>
+  <div class="bands">
+    <section>
+      <h2>The day</h2>
+      <ol>
+        {{ range $home.day }}
+        <li><span>{{ .label }}</span>{{ .note }}</li>
+        {{ end }}
+      </ol>
+    </section>
+    <section>
+      <h2>People</h2>
+      <ul>
+        {{ range $people }}
+        <li>
+          <a href="{{ .url }}">
+            {{ with .image }}<img src="{{ .url }}" alt="{{ .alt }}">{{ end }}
+            <span>{{ .title }}</span>
+            <em>{{ .role }}</em>
+          </a>
+        </li>
+        {{ end }}
+      </ul>
+    </section>
+    <section>
+      <h2>The term</h2>
+      <ol class="term">
+        {{ range $events }}
+        <li><a href="{{ .url }}">{{ .title }}</a><span>{{ .starts | date "2 January" }}</span></li>
+        {{ end }}
+      </ol>
+    </section>
+  </div>
+</section>

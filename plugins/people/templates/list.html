@@ -1,0 +1,15 @@
+<section class="index people">
+  <h1>People</h1>
+  <ol>
+    {{ range .Items }}
+    <li>
+      <a href="{{ .url }}">
+        {{ with .image }}<span class="portrait"><img src="{{ .url }}" alt="{{ .alt }}"></span>{{ end }}
+        <span class="title">{{ .title }}</span>
+      </a>
+      {{ with .role }}<span class="role">{{ . }}</span>{{ end }}
+      {{ with .summary }}<p>{{ . }}</p>{{ end }}
+    </li>
+    {{ end }}
+  </ol>
+</section>

@@ -1,0 +1,51 @@
+{
+  "collections": {
+    "people": [
+      {
+        "id": "mara",
+        "values": {
+          "title": "Mara Quinn",
+          "slug": "mara",
+          "role": "The morning",
+          "position": "01",
+          "summary": "Opens the gate.",
+          "image": {
+            "path": "media/4f/4f24f342663fcf023297be2cdda65cf475c1de43c39c1867eb0e9357f6c0262a.svg",
+            "alt": "A drawn portrait of Mara Quinn."
+          },
+          "status": "published"
+        }
+      },
+      {
+        "id": "leo",
+        "values": {
+          "title": "Leo Adey",
+          "slug": "leo",
+          "role": "The garden",
+          "position": "02",
+          "summary": "Is outside when they are outside.",
+          "image": {
+            "path": "media/80/80ae170d6c6d8ccfa426c2c1e42f49ed093c098de59fd4d92d70911b9b8c0bee.svg",
+            "alt": "A drawn portrait of Leo Adey."
+          },
+          "status": "published"
+        }
+      },
+      {
+        "id": "ida",
+        "values": {
+          "title": "Ida Voss",
+          "slug": "ida",
+          "role": "Bread and home",
+          "position": "03",
+          "summary": "Cuts the bread. Sees them to the gate.",
+          "image": {
+            "path": "media/44/448ed24192c5bae539fa52bce8524bd44c64686769e78d80c5bf382545b54a42.svg",
+            "alt": "A drawn portrait of Ida Voss."
+          },
+          "status": "published"
+        }
+      }
+    ]
+  }
+}

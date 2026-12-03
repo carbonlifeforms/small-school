@@ -1,0 +1,11 @@
+title = "Small School"
+author = "SiteMill"
+source = "https://github.com/carbonlifeforms/small-school"
+release = "v1.0.0"
+order = 7
+tags = ["school"]
+screenshots = ["screenshots/home.jpg"]
+
+description = """
+A kindergarten. The shape of the day, the people, and the term dates.
+"""

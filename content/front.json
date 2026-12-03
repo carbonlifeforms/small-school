@@ -1,0 +1,33 @@
+{
+  "singletons": {
+    "home": {
+      "id": "singleton",
+      "values": {
+        "name": "Small School",
+        "line": "A kindergarten at the end of a garden.",
+        "day": [
+          {
+            "label": "Eight",
+            "note": "The gate opens."
+          },
+          {
+            "label": "Half past",
+            "note": "Play, inside or out."
+          },
+          {
+            "label": "Ten",
+            "note": "Bread, and a sit down."
+          },
+          {
+            "label": "Half past ten",
+            "note": "The garden, if it is dry enough."
+          },
+          {
+            "label": "Twelve",
+            "note": "Coats, and the gate again."
+          }
+        ]
+      }
+    }
+  }
+}
