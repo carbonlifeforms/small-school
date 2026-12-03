@@ -25,10 +25,10 @@
 }
 
 :root {
-  --paper: #f6f1e4;
-  --ink: #3a2a22;
-  --accent: #d27a4a;
-  --line: rgba(58,42,34,0.18);
+  --paper: #f0b429;
+  --ink: #1c140c;
+  --accent: #1f6b4a;
+  --line: rgba(28,20,12,0.2);
   --sans: "Familjen Grotesk", "Avenir Next", "Segoe UI", sans-serif;
   --serif: "Newsreader", "Iowan Old Style", Palatino, "Palatino Linotype", serif;
 }
@@ -38,7 +38,7 @@ body {
   margin: 0;
   background: var(--paper);
   color: var(--ink);
-  font-family: var(--serif);
+  font-family: var(--sans);
   line-height: 1.45;
 }
 img { max-width: 100%; height: auto; }
@@ -99,8 +99,8 @@ main article h1, .piece h1 {
 
 
 .day { padding: 0.7rem 1.3rem 2rem; }
-.day h1 { font-weight: 400; font-size: 3.4rem; margin: 0; line-height: 0.9; }
-.day header p { font-style: italic; margin: 0.2rem 0 0.6rem; }
+.day h1 { font-family: var(--sans); font-weight: 500; font-size: 3.2rem; margin: 0; line-height: 0.9; }
+.day header p { font-family: var(--sans); margin: 0.25rem 0 0.6rem; font-size: 1.1rem; }
 .day .bands { display: grid; grid-template-columns: 1.1fr 1fr 0.8fr; gap: 1.2rem; }
 .day h2 { font-family: var(--sans); font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; border-top: 2px solid var(--accent); padding-top: 0.3rem; }
 .day ol, .day ul { list-style: none; padding: 0; margin: 0; }

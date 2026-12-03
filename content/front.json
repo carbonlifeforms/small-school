@@ -4,7 +4,7 @@
       "id": "singleton",
       "values": {
         "name": "Small School",
-        "line": "A kindergarten at the end of a garden.",
+        "line": "A kindergarten. Here is the day, and the term dates.",
         "day": [
           {
             "label": "Eight",
